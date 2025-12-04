@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv/
+venv/
+
+# FAISS / DB
+face_index.faiss
+face_meta.db
+
+# logs
+logs/
+*.log
+failed_images*.log
+bulk_enroll.done
+
+# OS
+.DS_Store
+Thumbs.db

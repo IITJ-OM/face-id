@@ -1,0 +1,15 @@
+# Core
+insightface>=0.7.0
+onnxruntime>=1.16.0
+onnx>=1.14.0
+numpy>=1.23
+opencv-python>=4.7
+Pillow>=10.0
+
+# FAISS - try pip first; if unavailable, use conda
+faiss-cpu>=1.7.3
+
+# Utilities
+tqdm>=4.65
+fastapi>=0.95
+uvicorn[standard]>=0.22
